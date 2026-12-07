@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classes | OFFBEAT Dance Academy</title>
+  <meta name="description" content="Explore OFFBEAT's six dance styles, filter by level and see the weekly timetable.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=Space+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">OFFBEAT<span>.</span></a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="classes.html" aria-current="page">Classes</a></li>
+          <li><a href="team.html">The People</a></li>
+          <li><a href="journal.html">Journal</a></li>
+        </ul>
+        <a href="journal.html#join" class="btn btn-small">Join us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== PAGE HERO ========== -->
+    <section class="page-hero">
+      <div class="container">
+        <p class="label">Classes / Six styles</p>
+        <h1>Find your <em>rhythm.</em></h1>
+        <p class="lead" style="margin-top:1.5rem;">Whether you have never danced before or you have been training for years, there is a class here for you. Browse the six styles below, filter by level, then check the weekly timetable.</p>
+      </div>
+    </section>
+
+    <!-- ========== FILTER + CLASS LIST ========== -->
+    <section class="section" style="padding-top:2rem;">
+      <div class="container">
+
+        <!-- The filter bar. script.js reads these two dropdowns. -->
+        <div class="filter-bar">
+          <div>
+            <label for="style-filter" class="label">Dance style</label>
+            <select id="style-filter">
+              <option value="all">All styles</option>
+              <option value="hip-hop">Hip-hop</option>
+              <option value="contemporary">Contemporary</option>
+              <option value="jazz">Jazz</option>
+              <option value="freestyle">Freestyle</option>
+              <option value="breaking">Breaking</option>
+              <option value="bollywood">Bollywood</option>
+            </select>
+          </div>
+          <div>
+            <label for="level-filter" class="label">Level</label>
+            <select id="level-filter">
+              <option value="all">All levels</option>
+              <option value="beginner">Beginner</option>
+              <option value="intermediate">Intermediate</option>
+              <option value="advanced">Advanced</option>
+            </select>
+          </div>
+          <button type="button" id="reset-filters" class="btn btn-outline btn-small">Reset</button>
+          <p class="label filter-count" id="filter-count" aria-live="polite"></p>
+        </div>
+
+        <div id="class-list">
+
+          <!-- 01 HIP-HOP -->
+          <article class="class-card" data-style="hip-hop" data-level="beginner intermediate">
+            <div class="class-image">
+              <img class="cover-img" src="https://images.unsplash.com/photo-1549813069-f95e44d7f498?auto=format&fit=crop&w=1200&q=80" alt="Hip-hop dancers in streetwear mid-move">
+            </div>
+            <div class="class-info">
+              <span class="number">01</span>
+              <h3>Hip-hop</h3>
+              <p>Learn the grooves, bounces and isolations that built street dance. We start with foundations, then move into short combos set to current tracks.</p>
+              <div class="class-meta">
+                <span class="tag pink">Beginner &ndash; Intermediate</span>
+                <span class="tag">60 min</span>
+              </div>
+              <a href="journal.html?style=hip-hop#join" class="btn">Enquire</a>
+            </div>
+          </article>
+
+          <!-- 02 CONTEMPORARY -->
+          <article class="class-card" data-style="contemporary" data-level="intermediate advanced">
+            <div class="class-image">
+              <img class="cover-img" src="https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?auto=format&fit=crop&w=1200&q=80" alt="Contemporary dancer reaching upward">
+            </div>
+            <div class="class-info">
+              <span class="number">02</span>
+              <h3>Contemporary</h3>
+              <p>Work with breath, weight and floor work to build fluid movement. Expect improvisation tasks, partner exercises and plenty of space to feel things out.</p>
+              <div class="class-meta">
+                <span class="tag pink">Intermediate &ndash; Advanced</span>
+                <span class="tag">75 min</span>
+              </div>
+              <a href="journal.html?style=contemporary#join" class="btn">Enquire</a>
+            </div>
+          </article>
+
+          <!-- 03 JAZZ -->
+          <article class="class-card" data-style="jazz" data-level="beginner intermediate">
+            <div class="class-image">
+              <img class="cover-img" src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=1200&q=80" alt="Jazz dancer holding a sharp pose in a studio">
+            </div>
+            <div class="class-info">
+              <span class="number">03</span>
+              <h3>Jazz</h3>
+              <p>Sharp lines, turns and big stage energy. We work on posture, flexibility and performance quality, finishing every class with a full-out run.</p>
+              <div class="class-meta">
+                <span class="tag pink">Beginner &ndash; Intermediate</span>
+                <span class="tag">60 min</span>
+              </div>
+              <a href="journal.html?style=jazz#join" class="btn">Enquire</a>
+            </div>
+          </article>
+
+          <!-- 04 FREESTYLE -->
+          <article class="class-card" data-style="freestyle" data-level="beginner intermediate advanced">
+            <div class="class-image">
+              <img class="cover-img" src="https://images.unsplash.com/photo-1545959570-a94084071b5d?auto=format&fit=crop&w=1200&q=80" alt="Dancer improvising with arms wide open">
+            </div>
+            <div class="class-info">
+              <span class="number">04</span>
+              <h3>Freestyle</h3>
+              <p>No set choreography. Through games, cyphers and prompts you learn to trust your instincts and respond to music in the moment.</p>
+              <div class="class-meta">
+                <span class="tag pink">All levels</span>
+                <span class="tag">90 min</span>
+              </div>
+              <a href="journal.html?style=freestyle#join" class="btn">Enquire</a>
+            </div>
+          </article>
+
+          <!-- 05 BREAKING -->
+          <article class="class-card" data-style="breaking" data-level="intermediate advanced">
+            <div class="class-image">
+              <img class="cover-img" src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?auto=format&fit=crop&w=1200&q=80" alt="Breakdancer in a freeze position on the floor">
+            </div>
+            <div class="class-info">
+              <span class="number">05</span>
+              <h3>Breaking</h3>
+              <p>Toprock, footwork, freezes and the first steps toward power moves. Strength and conditioning are built into every session.</p>
+              <div class="class-meta">
+                <span class="tag pink">Intermediate &ndash; Advanced</span>
+                <span class="tag">90 min</span>
+              </div>
+              <a href="journal.html?style=breaking#join" class="btn">Enquire</a>
+            </div>
+          </article>
+
+          <!-- 06 BOLLYWOOD -->
+          <article class="class-card" data-style="bollywood" data-level="beginner">
+            <div class="class-image">
+              <img class="cover-img" src="https://images.unsplash.com/photo-1599447292180-45fd84092ef0?auto=format&fit=crop&w=1200&q=80" alt="Bollywood dancer in a colourful outfit">
+            </div>
+            <div class="class-info">
+              <span class="number">06</span>
+              <h3>Bollywood</h3>
+              <p>Expressive hands, bright rhythms and joyful storytelling. A friendly class where we learn a full song routine step by step.</p>
+              <div class="class-meta">
+                <span class="tag pink">Beginner</span>
+                <span class="tag">60 min</span>
+              </div>
+              <a href="journal.html?style=bollywood#join" class="btn">Enquire</a>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="no-results" id="no-results">No classes match that combination. Try resetting the filters.</p>
+      </div>
+    </section>
+
+    <!-- ========== TIMETABLE ========== -->
+    <section class="section bg-sage" id="timetable">
+      <div class="container">
+        <div class="section-head">
+          <span class="label">Weekly timetable</span>
+          <span class="label">Follows the filters above</span>
+        </div>
+
+        <h2 style="margin-bottom:2.5rem;">This <em>week.</em></h2>
+
+        <table class="timetable">
+          <thead>
+            <tr>
+              <th scope="col">Day</th>
+              <th scope="col">Time</th>
+              <th scope="col">Dance style</th>
+              <th scope="col">Level</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-style="hip-hop" data-level="beginner">
+              <td>Monday</td><td>5:00 pm</td><td>Hip-hop</td><td>Beginner</td>
+            </tr>
+            <tr data-style="contemporary" data-level="intermediate">
+              <td>Monday</td><td>6:30 pm</td><td>Contemporary</td><td>Intermediate</td>
+            </tr>
+            <tr data-style="jazz" data-level="beginner">
+              <td>Tuesday</td><td>5:30 pm</td><td>Jazz</td><td>Beginner</td>
+            </tr>
+            <tr data-style="breaking" data-level="intermediate">
+              <td>Wednesday</td><td>6:00 pm</td><td>Breaking</td><td>Intermediate</td>
+            </tr>
+            <tr data-style="bollywood" data-level="beginner">
+              <td>Thursday</td><td>5:00 pm</td><td>Bollywood</td><td>Beginner</td>
+            </tr>
+            <tr data-style="hip-hop" data-level="intermediate">
+              <td>Thursday</td><td>6:30 pm</td><td>Hip-hop</td><td>Intermediate</td>
+            </tr>
+            <tr data-style="contemporary" data-level="advanced">
+              <td>Friday</td><td>6:00 pm</td><td>Contemporary</td><td>Advanced</td>
+            </tr>
+            <tr data-style="freestyle" data-level="beginner intermediate advanced">
+              <td>Saturday</td><td>11:00 am</td><td>Freestyle</td><td>All levels</td>
+            </tr>
+            <tr data-style="breaking" data-level="advanced">
+              <td>Saturday</td><td>2:00 pm</td><td>Breaking</td><td>Advanced</td>
+            </tr>
+            <tr data-style="jazz" data-level="intermediate">
+              <td>Sunday</td><td>4:00 pm</td><td>Jazz</td><td>Intermediate</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ========== JOIN A CLASS ========== -->
+    <section class="section cta-band">
+      <div class="container">
+        <p class="label">Ready?</p>
+        <h2>Pick a class. <em>Show up.</em></h2>
+        <a href="journal.html#join" class="btn">Join a class</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">OFFBEAT<span>.</span></a>
+          <p style="margin-top:1rem;">Movement has no rules.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="classes.html">Classes</a></li>
+            <li><a href="team.html">The People</a></li>
+            <li><a href="journal.html">Journal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:hello@offbeatdance.example">hello@offbeatdance.example</a></li>
+            <li>+00 000 000 0000</li>
+            <li>Studio 4, Placeholder Street, Your City</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <ul>
+            <li><a href="#" aria-label="OFFBEAT on Instagram">Instagram</a></li>
+            <li><a href="#" aria-label="OFFBEAT on YouTube">YouTube</a></li>
+            <li><a href="#" aria-label="OFFBEAT on TikTok">TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright label">
+        <span>&copy; <span id="current-year">2026</span> OFFBEAT Dance Academy</span>
+        <span>A college web project</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
